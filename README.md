@@ -74,7 +74,7 @@ Iniciativa independente de desenvolvimento de software e jogos, criada em parcer
 
 Nosso objetivo é aprender, experimentar ideias, desenvolver projetos próprios e evoluir juntos na criação de soluções e experiências digitais.
 
-🔗 **Organização:** [Spectral Pixels no GitHub](https://github.com/SpectralPixels)
+🔗 **Organização:** [Spectral Pixels no GitHub](https://github.com/Spectral-Pixels)
 
 ---
 
@@ -82,13 +82,19 @@ Nosso objetivo é aprender, experimentar ideias, desenvolver projetos próprios 
 
 ### Linguagens e Desenvolvimento
 
-\<img align="left" alt="Python" title="Python" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg)"/> \<img align="left" alt="JavaScript" title="JavaScript" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg)"/> \<img align="left" alt="HTML5" title="HTML5" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)"/> \<img align="left" alt="CSS3" title="CSS3" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg)"/>
+\<img align="left" alt="Python" title="Python" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg)"/>
+\<img align="left" alt="JavaScript" title="JavaScript" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg)"/>
+\<img align="left" alt="HTML5" title="HTML5" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)"/>
+\<img align="left" alt="CSS3" title="CSS3" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg)"/>
 
 \<br/>\<br/>
 
 ### Backend e Banco de Dados
 
-\<img align="left" alt="FastAPI" title="FastAPI" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg)"/> \<img align="left" alt="SQLite" title="SQLite" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg)"/> \<img align="left" alt="PostgreSQL" title="PostgreSQL" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg)"/> \<img align="left" alt="MySQL" title="MySQL" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg)"/>
+\<img align="left" alt="FastAPI" title="FastAPI" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg)"/>
+\<img align="left" alt="SQLite" title="SQLite" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg)"/>
+\<img align="left" alt="PostgreSQL" title="PostgreSQL" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg)"/>
+\<img align="left" alt="MySQL" title="MySQL" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg)"/>
 
 \<br/>\<br/>
 
@@ -128,7 +134,7 @@ Nosso objetivo é aprender, experimentar ideias, desenvolver projetos próprios 
 ## 📫 Contato
 
 \<a href="[https://www.linkedin.com/in/diogo-pereira-691825357/](https://www.linkedin.com/in/diogo-pereira-691825357/)" target="\_blank">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Diogo%20Pereira-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Diogo%20Pereira-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Diogo%20Pereira-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Diogo%20Pereira-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn - Diogo Pereira"/>
 \</a>
 
 ---

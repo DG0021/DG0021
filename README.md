@@ -21,7 +21,6 @@ Acredito que a melhor forma de aprender é construindo, errando, corrigindo e ev
 Aplicação web desenvolvida para um profissional autônomo, com o objetivo de apresentar serviços, facilitar o contato com clientes e organizar agendamentos por meio de um painel administrativo.
 
 **Frontend**
-
 - Interface pública para apresentação de serviços, valores e informações.
 - Layout responsivo para dispositivos móveis.
 - Consulta de horários disponíveis.
@@ -30,7 +29,6 @@ Aplicação web desenvolvida para um profissional autônomo, com o objetivo de a
 - Painel administrativo integrado à API.
 
 **Backend**
-
 - API REST desenvolvida com Python e FastAPI.
 - Banco de dados PostgreSQL hospedado no Neon.
 - Autenticação com JWT.
@@ -40,7 +38,6 @@ Aplicação web desenvolvida para um profissional autônomo, com o objetivo de a
 - Controle de status de pagamentos e atendimentos.
 
 **Infraestrutura e Deploy**
-
 - Backend hospedado no Render.
 - Banco de dados PostgreSQL na Neon.
 - Frontend hospedado no Cloudflare Pages.
@@ -82,27 +79,30 @@ Nosso objetivo é aprender, experimentar ideias, desenvolver projetos próprios 
 
 ### Linguagens e Desenvolvimento
 
-\<img align="left" alt="Python" title="Python" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg)"/>
-\<img align="left" alt="JavaScript" title="JavaScript" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg)"/>
-\<img align="left" alt="HTML5" title="HTML5" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)"/>
-\<img align="left" alt="CSS3" title="CSS3" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg)"/>
-
-\<br/>\<br/>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
 
 ### Backend e Banco de Dados
 
-\<img align="left" alt="FastAPI" title="FastAPI" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg)"/>
-\<img align="left" alt="SQLite" title="SQLite" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg)"/>
-\<img align="left" alt="PostgreSQL" title="PostgreSQL" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg)"/>
-\<img align="left" alt="MySQL" title="MySQL" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg)"/>
-
-\<br/>\<br/>
+<p align="left">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
 
 ### Infraestrutura, Versionamento e Ferramentas
 
-\<img align="left" alt="Git" title="Git" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg)"/> \<img align="left" alt="GitHub" title="GitHub" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg)"/> \<img align="left" alt="Linux" title="Linux" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg)"/> \<img align="left" alt="VS Code" title="VS Code" width="35px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg)"/>
-
-\<br/>\<br/>
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
 
 ---
 
@@ -133,9 +133,9 @@ Nosso objetivo é aprender, experimentar ideias, desenvolver projetos próprios 
 
 ## 📫 Contato
 
-\<a href="[https://www.linkedin.com/in/diogo-pereira-691825357/](https://www.linkedin.com/in/diogo-pereira-691825357/)" target="\_blank">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Diogo%20Pereira-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Diogo%20Pereira-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn - Diogo Pereira"/>
-\</a>
+<a href="https://www.linkedin.com/in/diogo-pereira-691825357/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Diogo%20Pereira-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Diogo Pereira"/>
+</a>
 
 ---
 

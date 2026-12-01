@@ -1,142 +1,272 @@
+
 # 👨‍💻 Diogo Pereira
 
-**`Desenvolvedor em Formação | Full Stack Developer`**
+### Desenvolvedor em Formação | ADS | Backend & Full Stack
 
 Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) pela UNOPAR**, apaixonado por tecnologia, programação e desenvolvimento de software.
 
-Venho construindo minha jornada na área de tecnologia por meio de estudos, projetos práticos e experimentação. Tenho conhecimentos em **Python, JavaScript, desenvolvimento web, APIs REST, bancos de dados, Linux, redes e Git**, buscando transformar aprendizado em soluções funcionais.
+Estou construindo minha carreira na área de desenvolvimento, estudando na prática, desenvolvendo projetos próprios e explorando diferentes áreas da tecnologia, desde programação e APIs até bancos de dados, Linux, redes e infraestrutura.
 
-Meu foco atual é o desenvolvimento **Backend e Full Stack**, com interesse também em infraestrutura, automação e cibersegurança.
-
-Acredito que a melhor forma de aprender é construindo, errando, corrigindo e evoluindo. Por isso, utilizo este GitHub para compartilhar projetos, documentar minha evolução e desenvolver habilidades que me preparem para trabalhar com tecnologia na prática.
-
-🎯 **Objetivo:** conquistar minha primeira oportunidade profissional na área de tecnologia, contribuir com projetos reais e continuar evoluindo como desenvolvedor.
+Meu objetivo é conquistar minha primeira oportunidade profissional em tecnologia, continuar evoluindo como desenvolvedor e transformar conhecimento em projetos reais.
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🚀 Tecnologias e ferramentas
 
-### 🔮 Oráculo Henrique — Plataforma Full Stack de Agendamentos
+### 💻 Linguagens e desenvolvimento
 
-Aplicação web desenvolvida para um profissional autônomo, com o objetivo de apresentar serviços, facilitar o contato com clientes e organizar agendamentos por meio de um painel administrativo.
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Frontend**
-- Interface pública para apresentação de serviços, valores e informações.
-- Layout responsivo para dispositivos móveis.
-- Consulta de horários disponíveis.
-- Solicitação de agendamentos.
-- Integração com WhatsApp.
-- Painel administrativo integrado à API.
+### ⚙️ Backend e APIs
 
-**Backend**
-- API REST desenvolvida com Python e FastAPI.
-- Banco de dados PostgreSQL hospedado no Neon.
-- Autenticação com JWT.
-- Senhas protegidas com hash.
-- Proteção de rotas administrativas.
-- CRUD e gerenciamento de serviços, horários, clientes e agendamentos.
-- Controle de status de pagamentos e atendimentos.
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-**Infraestrutura e Deploy**
-- Backend hospedado no Render.
-- Banco de dados PostgreSQL na Neon.
-- Frontend hospedado no Cloudflare Pages.
-- Integração entre frontend, backend e banco de dados em ambiente de produção.
+### 🗄️ Bancos de dados
 
-**Tecnologias:** Python, FastAPI, PostgreSQL, Neon, JavaScript, HTML, CSS, JWT, Git, GitHub, Render e Cloudflare Pages.
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
-🔗 **Projeto online:** [Oráculo Henrique](https://oraculo-henrique.pages.dev/)
+### 🔐 Segurança
 
----
+- Autenticação com JWT
+- Hash de senhas
+- Proteção de rotas
+- Controle de acesso
+- Fundamentos de segurança de aplicações
 
-### 🖥️ Servidor Linux — Laboratório de Infraestrutura
+### 🖥️ Sistemas, infraestrutura e redes
 
-Laboratório prático utilizando um notebook antigo como servidor Linux, explorando conceitos de infraestrutura, redes e administração de sistemas.
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
-- Configuração de ambiente Linux Mint.
-- Acesso remoto utilizando SSH.
-- Configuração de servidor web com Nginx.
-- Aplicações utilizando Python e FastAPI.
-- Execução de serviços utilizando systemd.
-- Comunicação entre dispositivos através da rede local.
-- Testes de requisições HTTP e APIs.
+- Linux Mint
+- Terminal Linux
+- SSH
+- Servidores locais
+- Nginx
+- systemd
+- Fundamentos de redes de computadores
+- Comunicação entre dispositivos em rede local
+- HTTP e comunicação cliente-servidor
 
-**Tecnologias:** Linux Mint, SSH, Nginx, Python, FastAPI, systemd e redes de computadores.
+### 🛠️ Ferramentas e plataformas
 
----
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-### 🎮 Spectral Pixels — Desenvolvimento Indie
-
-Iniciativa independente de desenvolvimento de software e jogos, criada em parceria com um amigo.
-
-Nosso objetivo é aprender, experimentar ideias, desenvolver projetos próprios e evoluir juntos na criação de soluções e experiências digitais.
-
-🔗 **Organização:** [Spectral Pixels no GitHub](https://github.com/Spectral-Pixels)
-
----
-
-## 🛠️ Tecnologias e Ferramentas
-
-### Linguagens e Desenvolvimento
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
-
-### Backend e Banco de Dados
-
-<p align="left">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-</p>
-
-### Infraestrutura, Versionamento e Ferramentas
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-</p>
+- Git e GitHub
+- Visual Studio Code
+- Swagger / OpenAPI
+- Render
+- Neon Database
+- Cloudflare Pages
+- Deploy e hospedagem de aplicações
 
 ---
 
 ## 📚 Conhecimentos
 
-- 🐍 **Python:** lógica de programação, funções, estruturas de dados e desenvolvimento de aplicações.
-- ⚡ **FastAPI:** desenvolvimento de APIs REST, rotas, validações e integração entre sistemas.
-- 🌐 **Desenvolvimento Web:** HTML5, CSS3, JavaScript e integração frontend/backend.
-- 🗃️ **Banco de Dados:** SQL, SQLite, PostgreSQL e MySQL.
-- 🔐 **Autenticação e Segurança:** JWT, hash de senhas e proteção de rotas.
-- 🔧 **Versionamento:** Git, GitHub, commits e gerenciamento de repositórios.
-- ☁️ **Deploy:** Render, Neon e Cloudflare Pages.
-- 🐧 **Linux:** terminal, SSH, Nginx e gerenciamento de serviços com systemd.
-- 🌐 **Redes de Computadores:** fundamentos de redes, comunicação entre dispositivos e protocolos.
-- 🧩 **Engenharia de Software:** desenvolvimento, organização e estruturação de projetos.
-- 🤖 **Inteligência Artificial:** fundamentos e introdução ao desenvolvimento de modelos.
-- 🔒 **Cibersegurança:** estudando fundamentos de segurança, boas práticas e conceitos de proteção de sistemas.
+### Programação
+- Lógica de programação
+- Variáveis e tipos de dados
+- Operadores
+- Estruturas condicionais
+- Estruturas de repetição
+- Funções
+- Vetores e matrizes
+- Estruturas de dados
+- Modularização
+- Fundamentos de algoritmos
+
+### Linguagem C
+- Fundamentos da linguagem
+- Sintaxe e tipos de dados
+- Operadores
+- Condicionais
+- Laços de repetição
+- Funções
+- Vetores
+- Matrizes
+- Prática de lógica e resolução de problemas
+
+### Python
+- Fundamentos da linguagem
+- Estruturas de dados
+- Funções
+- Manipulação de dados
+- Automação
+- Desenvolvimento de aplicações
+- Integração com bancos de dados
+- Desenvolvimento de APIs com FastAPI
+
+### Desenvolvimento Web
+- HTML5
+- CSS3
+- JavaScript
+- Estruturação de páginas
+- Estilização de interfaces
+- Responsividade
+- Integração entre frontend e backend
+
+### Backend
+- Python
+- FastAPI
+- APIs REST
+- Métodos HTTP
+- Rotas e endpoints
+- Validação de dados
+- CRUD
+- Integração com bancos de dados
+- Autenticação JWT
+- Hash de senhas
+- Proteção de endpoints
+
+### Banco de dados
+- SQL
+- SQLite
+- PostgreSQL
+- Fundamentos de MySQL
+- CRUD
+- Consultas SQL
+- Estruturação de tabelas
+- Relacionamento entre dados
+- Integração de bancos de dados com aplicações
+
+### Infraestrutura e redes
+- Linux Mint
+- Administração básica de sistemas Linux
+- Terminal e comandos Linux
+- SSH
+- Nginx
+- systemd
+- Configuração de serviços
+- Servidor local
+- Comunicação em rede
+- Fundamentos de redes
+- Arquitetura cliente-servidor
+
+### Engenharia de software
+- Fundamentos de engenharia de software
+- Desenvolvimento incremental
+- Levantamento de requisitos
+- Organização de projetos
+- Versionamento de código
+- Git e GitHub
+- Documentação
+- Testes e validação
+- Desenvolvimento e manutenção de aplicações
+
+### Inteligência Artificial
+- Fundamentos de Inteligência Artificial
+- Introdução ao Machine Learning
+- Fundamentos de redes neurais
+- Experimentação com Python e TensorFlow/Keras
+- Treinamento e avaliação de modelos
+- Análise de resultados e métricas
 
 ---
 
-## 🎓 Cursos e Certificações
+## 🚀 Projetos
 
-- 🌐 **Programador Web** — IFRS
-- 🐍 **Linguagem de Programação Python - Básico** — Fundação Bradesco
-- 🗃️ **Administrando Banco de Dados** — Fundação Bradesco
+### 🔮 Oráculo Henrique — Aplicação Full Stack
+
+Projeto desenvolvido para um profissional autônomo, com o objetivo de criar uma aplicação real para apresentação de serviços e gerenciamento de agendamentos.
+
+**Frontend:**
+- Interface responsiva
+- Apresentação de serviços
+- Exibição de preços
+- Sistema de agendamentos
+- Integração com WhatsApp
+- Painel administrativo
+
+**Backend:**
+- Python
+- FastAPI
+- APIs REST
+- PostgreSQL
+- JWT
+- Hash de senhas
+- Proteção de rotas administrativas
+- CRUD de serviços, horários, clientes e agendamentos
+
+**Deploy e infraestrutura:**
+- Backend hospedado no Render
+- Banco de dados PostgreSQL hospedado no Neon
+- Frontend publicado no Cloudflare Pages
+
+🔗 **Projeto online:** https://oraculo-henrique.pages.dev/
+
+🔗 **Repositório:** https://github.com/DG0021/oraculo-henrique
+
+---
+
+### 🐧 Laboratório de Servidor Linux
+
+Projeto de aprendizado prático utilizando um notebook antigo como servidor Linux.
+
+- Linux Mint
+- Configuração de servidor local
+- Acesso remoto via SSH
+- Servidor web com Nginx
+- Aplicação Python com FastAPI
+- Serviços configurados com systemd
+- Comunicação entre computadores pela rede local
+- Testes de APIs
+- Integração entre dispositivos
+
+Projeto desenvolvido para aprender na prática conceitos de infraestrutura, redes, servidores e administração Linux.
+
+---
+
+### 🎮 Spectral Pixels
+
+Organização indie de desenvolvimento criada em parceria com um amigo, com foco em aprender, desenvolver projetos e explorar o universo da criação de software e jogos.
+
+🔗 **GitHub da organização:** https://github.com/Spectral-Pixels
+
+---
+
+## 🎓 Formação
+
+🎓 **Análise e Desenvolvimento de Sistemas (ADS)**  
+UNOPAR — Em andamento
+
+### 📜 Cursos e certificados
+
+- Programador Web — IFRS
+- Python Básico — Fundação Bradesco
+- Administrando Banco de Dados — Fundação Bradesco
+
+---
+
+## 🎯 Objetivos profissionais
+
+- Conquistar minha primeira oportunidade na área de tecnologia
+- Evoluir como desenvolvedor Backend Python
+- Desenvolver aplicações Full Stack
+- Aprimorar meus conhecimentos em C e Python
+- Aprender mais sobre bancos de dados e arquitetura de software
+- Aprofundar conhecimentos em Linux, redes e infraestrutura
+- Estudar cibersegurança e boas práticas de desenvolvimento
+- Construir projetos práticos e um portfólio sólido
 
 ---
 
 ## 📫 Contato
 
-<a href="https://www.linkedin.com/in/diogo-pereira-691825357/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Diogo%20Pereira-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Diogo Pereira"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Diogo_Pereira-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-pereira-691825357/)
 
 ---
 
-⭐ *Aprendendo na prática, construindo projetos e evoluindo um passo de cada vez.*
+⭐ Estou sempre aprendendo, desenvolvendo projetos e buscando evoluir um pouco mais a cada dia.

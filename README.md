@@ -229,9 +229,13 @@ Projeto desenvolvido para aprender na prática conceitos de infraestrutura, rede
 
 ---
 
-### 🎮 Spectral Pixels
+### 🎮 Spectral Pixels — Projeto 00: Site institucional e vitrine interativa
 
-Organização indie de desenvolvimento criada em parceria com um amigo, com foco em aprender, desenvolver projetos e explorar o universo da criação de software e jogos.
+Projeto colaborativo de evolução contínua da Spectral Pixels. O objetivo é criar o site institucional da empresa e uma vitrine interativa com demonstrações funcionais dos softwares desenvolvidos.
+
+- **Minha atuação:** Backend e infraestrutura
+- **Status:** Em planejamento
+- **Tecnologias:** A definir conforme os requisitos do projeto
 
 🔗 **GitHub da organização:** https://github.com/Spectral-Pixels
 
